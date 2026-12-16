@@ -1,29 +1,24 @@
 <a href="https://allisonfreittass.github.io/">
-  <picture>
-    <img src="assets/topo-noite.svg" alt="Allison Freitas" width="100%">
-  </picture>
+  <img src="assets/banner.png" alt="Allison Freitas — Full-stack Engineer" width="100%">
 </a>
 
-### Software engineer · Full-stack at F2 Tecnologia
+I build production APIs and connect ERP systems at **F2 Tecnologia** in Varginha, Brazil. I’m open to relocating to the Netherlands or elsewhere in the EU.
 
-I build systems that keep running when nobody is watching: public APIs, webhooks into ERPs and automations with LLMs. Based in Varginha, Brazil, and open to relocating to the Netherlands / EU.
+My current project is [V.I.S.A.O.](https://github.com/Allisonfreittass/visao). I’m exploring how an agent can keep its memories and goals even when the language model behind it changes.
 
-**Now** building [V.I.S.A.O.](https://github.com/Allisonfreittass/visao), a cognitive architecture with persistent memory.<br>
-**Beyond code** late nights, rain, The Neighbourhood.
+[Portfolio](https://allisonfreittass.github.io/) · [Résumé (PDF)](https://allisonfreittass.github.io/Allison_Freitas_Software_Engineer_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/allisonfreittass/) · [allisonfreittass@gmail.com](mailto:allisonfreittass@gmail.com)
 
-#### Selected work
+## Selected projects
 
-**[V.I.S.A.O.](https://github.com/Allisonfreittass/visao)** · An agent born without a name that decides who it is. *Python, FastAPI, PostgreSQL*<br>
-**[AURIS](https://github.com/Allisonfreittass/AURIS)** · A sales-call copilot that listens without a bot joining the room. *Electron, Python, faster-whisper*<br>
-**[gameboy](https://github.com/Allisonfreittass/gameboy)** · A Game Boy emulator in Go, 498 of 500 SM83 opcodes validated. *Go, Ebitengine*<br>
-**[Thoth AI](https://github.com/Allisonfreittass/thothai-web)** · Chat with your own documents, only claiming what has a source. *Next.js, FastAPI, RAG*<br>
-**[MyBlock](https://github.com/Allisonfreittass/myblock-backend)** · Rental contracts that enforce themselves, with nobody chasing. *Solidity, Vue*<br>
-**[webhook-go](https://github.com/Allisonfreittass/webhook-go)** · A webhook gateway where nothing entrusted to it gets lost. *Go, PostgreSQL*
-
-#### Stack
-
-TypeScript · Python · Go · SQL · Node · FastAPI · React · Next.js · PostgreSQL · Docker · Cloudflare · n8n
+| Project | What I built | Tools |
+| --- | --- | --- |
+| [V.I.S.A.O.](https://github.com/Allisonfreittass/visao) | An agent that recalls past conversations and carries goals across sessions. | Python, FastAPI, PostgreSQL |
+| [Auris](https://github.com/Allisonfreittass/AURIS) | A desktop copilot that transcribes sales calls locally and drafts follow-ups. | Electron, Python, faster-whisper |
+| [Game Boy](https://github.com/Allisonfreittass/gameboy) | A Go emulator with 498 of 500 SM83 opcodes validated. | Go, Ebitengine |
+| [Webhook-Go](https://github.com/Allisonfreittass/webhook-go) | A gateway that stores incoming events before acknowledging receipt. | Go, PostgreSQL |
+| [Thoth AI](https://github.com/Allisonfreittass/thothai-web) | A document search app that cites the passages behind each answer. | Next.js, FastAPI, RAG |
+| [MyBlock](https://github.com/Allisonfreittass/myblock-backend) | Smart contracts that apply late fees to overdue rent. | Solidity, Vue |
 
 ---
 
-[Portfolio](https://allisonfreittass.github.io/) · [LinkedIn](https://www.linkedin.com/in/allisonfreittass/) · [allisonfreittass@gmail.com](mailto:allisonfreittass@gmail.com)
+**Beyond code** · Late nights, rain and The Neighbourhood.
