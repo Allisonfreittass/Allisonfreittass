@@ -2,11 +2,24 @@
   <img src="assets/banner.png" alt="Allison Freitas — Full-stack Engineer" width="100%">
 </a>
 
-I build production APIs and connect ERP systems at **F2 Tecnologia** in Varginha, Brazil. I’m open to relocating to the Netherlands or elsewhere in the EU.
+I’m a full-stack engineer based in Varginha, Brazil. I’m open to relocating to the Netherlands or elsewhere in the EU.
 
 My current project is [V.I.S.A.O.](https://github.com/Allisonfreittass/visao). I’m exploring how an agent can keep its memories and goals even when the language model behind it changes.
 
 [Portfolio](https://allisonfreittass.github.io/) · [Résumé (PDF)](https://allisonfreittass.github.io/Allison_Freitas_Software_Engineer_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/allisonfreittass/) · [allisonfreittass@gmail.com](mailto:allisonfreittass@gmail.com)
+
+## Experience
+
+**F2 Tecnologia** · Full-stack Engineer · Mar 2025 – present
+
+I maintain two production REST APIs and connect ERP systems through webhooks. I also shipped three automation workflows using n8n and language models to reduce manual work.
+
+**Alignerr** · AI training · Freelance
+
+## Education
+
+- **PUC** · Postgraduate program in AI-First Full Stack Development · In progress
+- **UNIS-MG** · Bachelor’s degree in Computer Science · 2022 – 2025
 
 ## Selected projects
 
